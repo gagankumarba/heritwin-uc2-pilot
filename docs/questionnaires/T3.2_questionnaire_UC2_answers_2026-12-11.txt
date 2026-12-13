@@ -1,0 +1,123 @@
+Email
+
+
+
+Pilot name and institution
+UC2 – Telemark Canal Preparedness Pilot (Vrangfoss lock complex and dam, Telemark Canal, Norway). NTNU (technical lead) with Telemarkskanalen, Telemark fylkeskommune, TBC AS and Hafenstrom.
+
+
+What are the main activities or user journeys the pilot needs to support?
+- Inspect the condition of the locks and dam, and compare it over time against a georeferenced 3D baseline.
+- Inspect hard-to-access and submerged parts (e.g. during dewatering).
+- Follow water level/flow at Strengen (NVE) and see the flood/risk picture. Lock-wall sensors (pore pressure) only if the canal installs them – Open (Telemarkskanalen/TBC).
+- Find historical and technical documentation linked to each structure.
+- Give visitors and paddlers cleared information (history, water/hazard info).
+
+
+Who will use the systems or content (for example, curators, researchers, educators or visitors)?
+Canal owner/operator staff (management, maintenance, lock keepers); county heritage authority; NTNU researchers; scanning contractor (TBC). Public (visitors, paddlers) for cleared information only. Civil-protection users: Open (NTNU/TKANAL).
+
+
+What are the most important expected outcomes?
+A knowledge-based digital twin of Vrangfoss: a semantic model of each structure, linked to a georeferenced 3D baseline, documents and history, and updated with new observations (new scan epochs, NVE water levels, sensor data if installed), with provenance and uncertainty. It supports the canal's inspection, maintenance and flood-preparedness decisions.
+
+
+Which platforms, databases, tools or infrastructure does the pilot currently use?
+Laser scans in Autodesk ReCap and FARO Scene; Revit model of the lock; NTNU SharePoint/Teams; NTNU S3 object storage for scan data.
+
+
+Are there systems that must be retained or integrated with?
+- Retain NTNU storage as the master copy of scan and sensor data.
+- Integrate national open data: NVE hydrology (HydAPI, Strengen station), Kartverket elevation, NGU geology, NADAG boreholes, InSAR Norway/EGMS.
+- Canal operator's own systems (maintenance/lock logs): Open (TKANAL).
+
+
+Are there constraints related to hosting, institutional IT, devices or network access?
+Data must stay on NTNU-controlled infrastructure in Norway/EU. Partners need access from outside NTNU.
+
+
+Can you share a link to a visual overview of the technology stack?
+UC2 data silo diagram (attached/linked): https://studntnu-my.sharepoint.com/:b:/g/personal/gagankb_ntnu_no/IQAyQUuQXWvBSJlzjalq4GRzAQrJk2bPkw6uWLJQID2VLmY?e=DPLSey
+
+
+What kinds of data or assets will the pilot use or create?
+Uses: terrestrial laser scans (dam, locks, lock keeper's residence), BIM/Revit model, photos, drawings and archive records, open national geodata and hydrology. Creates: new georeferenced scan baseline, object register / knowledge graph linking all assets, derived models and public content. Uses NVE water-level series; lock-wall sensor data only if installed (Open, Telemarkskanalen).
+
+
+What formats, metadata or identifiers are currently used or required?
+Required: E57 (point clouds), IFC (BIM), EUREF89 NTM zone 10 / NN2000 coordinates; persistent IDs per structure and element; provenance and QC metadata per dataset. Proposed semantic model: CIDOC-CRM with GeoSPARQL (Open, NTNU).
+
+
+Are there restrictions concerning rights, privacy, sensitive information, GDPR or access?
+Dam and power-station data are sensitive critical infrastructure: no public release, and release beyond the project only with the canal owner's approval. Other assets are internal until cleared. Little personal data expected; Open if visitor data is collected.
+
+
+What data needs to be imported, uploaded, shared or discovered through ECCCH?
+Metadata, the object register and semantic layer, and cleared derived content (e.g. simplified models, public information). Not raw scans or dam data.
+
+
+Are any APIs, ingestion tools or exchange formats already identified?
+Open (NTNU with WP5). Expected: JSON-LD, DCAT-AP, SHACL validation, IFC, E57; NVE HydAPI as an external source.
+
+
+What should remain in the institution’s own infrastructure, and what may be shared?
+Local: raw and registered scans, dam data, raw sensor data. Shareable: metadata, object register, cleared derived content. Exact sharing rules: Open (NTNU + Telemarkskanalen).
+
+
+Does the pilot expect to use Arches? If so, for what purpose and with what types of records or data?
+Not planned for UC2's own data. UC2 will follow the WP5 choice for the interim data space (Arches + connector) if metadata needs to be published there.
+
+
+Are there existing databases or data models that need to be mapped or connected?
+ReCap/Revit/IFC models; UC2 object/data register (Excel/CSV now, moving to a knowledge graph); national geodata and hydrology services.
+
+
+What database or hosting requirements are already known?
+600 GB object storage at NTNU (archive and working buckets together); retention at least until 2030. A time-series store only if sensors are installed.
+
+
+Who should be able to view, add, edit, approve or publish data?
+View: project partners (by tier). Add: NTNU and the scanning contractor. Edit/curate: NTNU. Approve and publish: Telemarkskanalen for anything sensitive or public.
+
+
+Are there authentication, security, privacy, consent or data-sovereignty requirements?
+Individual accounts/keys per partner; data sovereignty with the canal owner and NTNU; audit of who accessed sensitive data (desirable).
+
+
+Does any material need restricted or tiered access?
+Yes – three tiers: restricted (dam/critical infrastructure), internal (project partners), public (cleared content).
+
+
+What technical, operational or institutional constraints could affect implementation?
+Legacy scans are not georeferenced and lack QC reports; dam security limits sharing and on-site capture (no photos/drones on the dam).
+
+
+Which other partners, systems, datasets or decisions does the pilot depend on?
+TBC (new scans), Telemarkskanalen (approvals, archive material, needs), NVE (hydrology API), NTNU storage (S3), WP5 for ECCCH interfaces. Norsjøkraft power-station/flow data.
+
+What are the main technical risks or unresolved questions?
+- Sharing rules for sensitive data – Open (NTNU + Telemarkskanalen).
+- Accuracy of the 2016/2017 scans is unknown until they are re-registered.
+- Scan accuracy: no raw data exists for the 2016 dam scan, so it cannot be re-registered with a QC report; only the 2017 lock scans can be checked. Millimetre-level change detection may require an independent survey.
+- ECCCH interfaces: the WP5 interoperability layer and its APIs are not yet defined, so UC2 cannot yet fix its exchange formats.
+- Model integration: linking BIM/IFC, laser scans, GIS and heritage knowledge (CIDOC-CRM) with provenance and uncertainty has not yet been demonstrated for a structure of this type.
+
+
+Which requirements are essential for the pilot, and which would be desirable?
+Essential: georeferenced 3D baseline with QC; condition comparison over time; documentation linked to structures; water-level/flood picture at Strengen; tiered secure access. Desirable: lock-wall sensor monitoring (if installed); paddler hazard information (Need-010); extreme-weather simulation; rebuild-after-disaster documentation. Visitor information (Need-007): rated High by the canal but outside NTNU's research scope – Open whether 3DI/TKANAL deliver it in the pilot (Bjørn/TKANAL).
+
+
+How will the pilot team know that the technical solution is usable and fit for purpose?
+Canal staff can answer their priority questions (e.g. "has this wall moved since the baseline?") from the system, tested with them in workshops.
+
+
+Are there measurable acceptance criteria or targets already agreed?
+Open – none agreed yet. Scan accuracy target to be set with the new scan specification (NTNU + TBC).
+
+
+Please share links to any relevant architecture diagrams, data models, API documentation, system descriptions or sample metadata.
+UC2 data silo diagram (same as Q8). Further documentation on request.
+
+
+Who is the technical contact for follow-up? Please include their name and work email.
+Gagan Kumar, NTNU – gagan.k.b.a.kumar@ntnu.no

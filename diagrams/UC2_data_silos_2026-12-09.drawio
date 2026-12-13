@@ -1,0 +1,163 @@
+<mxfile host="Electron">
+  <diagram id="uc2silos" name="UC2 data silos">
+    <mxGraphModel dx="2347" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="930" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;" value="&lt;font style=&quot;font-size:24px&quot;&gt;&lt;b&gt;UC2 data silos – Telemark Canal (Vrangfoss)&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="1480" x="41" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="S1" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S1 Reality capture&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Laser scans (locks, dam, residence)&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 002, 003, 008, 009, 012&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: Brage S3&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S2 Models&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Revit, IFC&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 001, 008, 009, 011&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: Brage S3&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="342" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="S3" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S3 Drawings and archives&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Drawings, archive records&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 001, 006, 009, 011&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: Brage S3&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="644" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="S4" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S4 Condition and inspection&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Inspection records&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 002, 003, 005&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: SharePoint&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="946" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="S5" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S5 Monitoring time series&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Sensor data&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 002, 004, 012&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: S3 working, then a time-series store&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="1248" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dam" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#f4a6a6;strokeColor=#b71c1c;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Dam scans: Confidential&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;NICE-2 or encrypted storage until S3 is approved for it&lt;/font&gt;" vertex="1">
+          <mxGeometry height="54" width="248" x="52" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="S0" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;S0 Object register and knowledge layer – the spine linking all silos&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Phase 1: Excel/CSV object register.  Phase 2: graph on CIDOC-CRM/HDTO, CRMinf, PROV-O, IFC, GeoSPARQL (SOSA candidate), checked with competency questions, SHACL and fitness for purpose.&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Object IDs (proposed): &amp;lt;Site&amp;gt;-&amp;lt;Structure&amp;gt;-&amp;lt;Element&amp;gt;, e.g. VRF-LCK-C1…C5, VRF-DAM, VRF-RES, VRF-PWR, STR-GAU&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="1480" x="40" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="S6" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S6 Hydrology&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;NVE data, Norsjøkraft data&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 004, 010, 013, 014&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: Federated (stays at source)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="40" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="S7" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S7 Terrain and ground&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;DTM, NGU, NADAG, quick clay, InSAR/EGMS&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 004, 011, 012, 014&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: Federated (stays at source)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="342" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="S8" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S8 Operations and maintenance&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Lock logs, maintenance&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 003, 005&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: SharePoint&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="644" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="S9" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#c8e6c9;strokeColor=#2e7d32;fontColor=#000000;" value="&lt;font style=&quot;font-size:15px&quot;&gt;&lt;b&gt;S9 Public information&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Derived and cleared material only&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:6px&quot;&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Needs: 007, 010&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;Storage: Not yet decided&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="946" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#ffffff;strokeColor=#999999;fontColor=#000000;" value="&lt;font style=&quot;font-size:13px&quot;&gt;&lt;b&gt;NTNU information classification&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="170" width="272" x="1248" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#c8e6c9;strokeColor=#2e7d32;fontColor=#000000;" value="&lt;font style=&quot;font-size:11px&quot;&gt;Open (green): only cleared, published material&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="248" x="1260" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fff59d;strokeColor=#c9a800;fontColor=#000000;" value="&lt;font style=&quot;font-size:11px&quot;&gt;Internal (yellow): all other UC2 data, incl. S0&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="248" x="1260" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#f4a6a6;strokeColor=#b71c1c;fontColor=#000000;" value="&lt;font style=&quot;font-size:11px&quot;&gt;Confidential (red): anything about the Vrangfoss dam, in any silo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="248" x="1260" y="568" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;" value="&lt;font style=&quot;font-size:11px&quot;&gt;Strictly confidential (black): none in UC2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="248" x="1260" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="needs" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#ffffff;strokeColor=#999999;fontColor=#000000;" value="&lt;font style=&quot;font-size:14px&quot;&gt;&lt;b&gt;UC2 needs served (matrix v0.6, priorities agreed with TKANAL 2 Dec 2026; bold = High priority)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="1480" x="40" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="n001" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;001 Documentation access – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="60" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="n002" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;002 Condition over time – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="60" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="n003" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;003 Hard-to-access inspection – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="60" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="n004" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;004 Environmental impact and risk – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="60" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="n005" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;005 Risk-based maintenance – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="425" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="n006" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;006 Heritage ↔ history link – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="425" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="n007" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;007 Visitor information – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="425" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="n008" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;008 3D baseline – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="425" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="n009" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;009 Rebuild after disaster – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="790" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="n010" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;010 Paddler hazard information – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="790" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="n011" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;011 How the dam is built – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="790" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="n012" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;012 Lock walls (sensors) – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="790" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="n013" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#fa6800;strokeColor=#C73500;fontColor=#000000;" value="&lt;font style=&quot;font-size:12px&quot;&gt;&lt;b&gt;013 Water flow at Strengen – High&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="1155" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="n014" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingTop=4;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;" value="&lt;font style=&quot;font-size:12px&quot;&gt;014 Extreme-weather simulation – Medium&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="345" x="1155" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="foot" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#000000;" value="&lt;font style=&quot;font-size:11px&quot;&gt;Sources: HERITWIN_data_silo_blueprint.md; UC2 needs and work plan (matrix v0.6); GK classification decision 9 Dec 2026. Edit in diagrams.net (draw.io).&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="1480" x="40" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="S1" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.0919;entryY=0;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="176" y="280" as="sourcePoint" />
+            <mxPoint x="176" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="S2" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2959;entryY=0;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="478" y="280" as="sourcePoint" />
+            <mxPoint x="478" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="S3" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="280" as="sourcePoint" />
+            <mxPoint x="780" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="S4" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7041;entryY=0;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1082" y="280" as="sourcePoint" />
+            <mxPoint x="1082" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="S5" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.9081;entryY=0;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1384" y="280" as="sourcePoint" />
+            <mxPoint x="1384" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="S6" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.0919;entryY=1;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="176" y="470" as="sourcePoint" />
+            <mxPoint x="176" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="S7" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.2959;entryY=1;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="478" y="470" as="sourcePoint" />
+            <mxPoint x="478" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="S8" style="endArrow=classic;startArrow=none;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="470" as="sourcePoint" />
+            <mxPoint x="780" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="S9" style="endArrow=none;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7041;entryY=1;entryDx=0;entryDy=0;fontColor=#000000;" target="S0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1082" y="470" as="sourcePoint" />
+            <mxPoint x="1082" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

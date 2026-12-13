@@ -1,0 +1,16 @@
+# Never commit data or secrets
+*.rcp
+*.rcs
+*.fls
+*.e57
+*.las
+*.laz
+*.rvt
+*.nwc
+*.env
+.env*
+*credentials*
+*secret*
+*.key
+__pycache__/
+.DS_Store
